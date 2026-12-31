@@ -22,7 +22,7 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Tester avec Windows PowerShell 5.1 (celui des postes de l'agence)
         shell: powershell
         run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File docs/guide-utilisateur/tests-outil-photo/test.ps1
